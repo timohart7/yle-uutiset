@@ -7,6 +7,26 @@
 <language>fi</language>
 <itunes:image href="https://yle.fi/ukko/assets/img/yle-logo-180.png"/>
 <item>
+  <title>Tänään vietetään Jean Sibeliuksen päivää</title>
+  <link>https://yle.fi/a/74-20261141</link>
+  <guid>https://yle.fi/a/74-20261141</guid>
+  <pubDate>Tue, 08 Dec 2026 04:16:32 +0200</pubDate>
+  <description></description>
+  <enclosure url="https://article-audio-backend-prod.c1.yle.fi/87-74-20261141.1796696192-001.mp3" length="0" type="audio/mpeg"/>
+  <itunes:duration>0:33</itunes:duration>
+  <itunes:image href="https://img.img-cdn.yle.fi/crop_extract,w_3126,h_1758,x_0,y_132/crop_fill,w_1200,h_628/f_auto/39-146336968207fe9f0901/1746960588"/>
+</item>
+<item>
+  <title>Zelenskyi vierailulle Suomeen</title>
+  <link>https://yle.fi/a/74-20261139</link>
+  <guid>https://yle.fi/a/74-20261139</guid>
+  <pubDate>Tue, 08 Dec 2026 01:46:00 +0200</pubDate>
+  <description></description>
+  <enclosure url="https://article-audio-backend-prod.c1.yle.fi/87-74-20261139.1796687160-003.mp3" length="0" type="audio/mpeg"/>
+  <itunes:duration>0:40</itunes:duration>
+  <itunes:image href="https://img.img-cdn.yle.fi/crop_fill,w_1200,h_628/f_auto/39-12692236617e49e05397"/>
+</item>
+<item>
   <title>Poliisia uhattiin aseella Oulussa</title>
   <link>https://yle.fi/a/74-20261133</link>
   <guid>https://yle.fi/a/74-20261133</guid>
