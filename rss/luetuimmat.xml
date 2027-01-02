@@ -7,6 +7,66 @@
 <language>fi</language>
 <itunes:image href="https://yle.fi/ukko/assets/img/yle-logo-180.png"/>
 <item>
+  <title>WSJ: Yhdysvallat siirtää sotilaskalustoa mahdollista uutta Kuuba-iskua varten</title>
+  <link>https://yle.fi/a/74-20264801</link>
+  <guid>https://yle.fi/a/74-20264801</guid>
+  <pubDate>Fri, 01 Jan 2027 23:30:18 +0200</pubDate>
+  <description>Sotakalusto siirretään paikoilleen mahdollista toista iskukierrosta varten, jos Yhdysvaltain presidentti Donald Trump määrää sellaisen.</description>
+  <enclosure url="https://article-audio-backend-prod.c1.yle.fi/87-74-20264801.1798839018-001.mp3" length="0" type="audio/mpeg"/>
+  <itunes:duration>1:16</itunes:duration>
+  <itunes:image href="https://img.img-cdn.yle.fi/crop_extract,w_6144,h_3456,x_0,y_617/crop_fill,w_1200,h_628/f_auto/39-17596216b367a3803fa0/1798732454"/>
+</item>
+<item>
+  <title>Trump vahvistaa: Yhdysvallat iski Iraniin</title>
+  <link>https://yle.fi/a/74-20264804</link>
+  <guid>https://yle.fi/a/74-20264804</guid>
+  <pubDate>Sat, 02 Jan 2027 01:39:37 +0200</pubDate>
+  <description>Trump varoitti, että jos Iran hyökkää alueellista energiainfrastruktuuria vastaan, Iranin kohteet ”tuhotaan samanaikaisesti täysin”.</description>
+  <enclosure url="https://article-audio-backend-prod.c1.yle.fi/87-74-20264804.1798846777-003.mp3" length="0" type="audio/mpeg"/>
+  <itunes:duration>0:50</itunes:duration>
+  <itunes:image href="https://img.img-cdn.yle.fi/crop_extract,w_5999,h_3374,x_0,y_612/crop_fill,w_1200,h_628/f_auto/39-17582486b3215b0e8e1c/1798444502"/>
+</item>
+<item>
+  <title>Kuhmoisissa valtatie 24:llä palanut kuorma-auto on saatu sammumaan – haittaa liikenteelle</title>
+  <link>https://yle.fi/a/74-20264795</link>
+  <guid>https://yle.fi/a/74-20264795</guid>
+  <pubDate>Fri, 01 Jan 2027 20:26:57 +0200</pubDate>
+  <description>Palon syttymissyyksi epäillään teknistä vikaa.</description>
+  <enclosure url="https://article-audio-backend-prod.c1.yle.fi/87-74-20264795.1798834269-001.mp3" length="0" type="audio/mpeg"/>
+  <itunes:duration>1:13</itunes:duration>
+  <itunes:image href="https://img.img-cdn.yle.fi/crop_extract,w_1080,h_607,x_0,y_268/crop_fill,w_1200,h_628/f_auto/39-17598326b37efe7127a8/1798828149"/>
+</item>
+<item>
+  <title>Kolumbiassa liki 30 kuoli iskuissa huumeiden salakuljettajia vastaan</title>
+  <link>https://yle.fi/a/74-20264802</link>
+  <guid>https://yle.fi/a/74-20264802</guid>
+  <pubDate>Sat, 02 Jan 2027 00:24:12 +0200</pubDate>
+  <description>Kyseessä on suurin ilmaiskujen aiheuttama uhriluku aseellisille ryhmille sen jälkeen, kun presidentti Abelardo de la Espriella nousi valtaan elokuussa.</description>
+  <enclosure url="https://article-audio-backend-prod.c1.yle.fi/87-74-20264802.1798842252-001.mp3" length="0" type="audio/mpeg"/>
+  <itunes:duration>1:07</itunes:duration>
+  <itunes:image href="https://img.img-cdn.yle.fi/crop_extract,w_3997,h_2248,x_1,y_0/crop_fill,w_1200,h_628/f_auto/39-17506576b1a145e49f17/1796871397"/>
+</item>
+<item>
+  <title>Eric-myrsky piinannut Ranskaa ja Britanniaa: sähköt poikki sadoilta tuhansilta</title>
+  <link>https://yle.fi/a/74-20264792</link>
+  <guid>https://yle.fi/a/74-20264792</guid>
+  <pubDate>Fri, 01 Jan 2027 19:52:45 +0200</pubDate>
+  <description>Lumisade ja tuulet ovat tukkineet teitä sekä häirinneet juna- ja lentoliikennettä.</description>
+  <enclosure url="https://article-audio-backend-prod.c1.yle.fi/87-74-20264792.1798825965-004.mp3" length="0" type="audio/mpeg"/>
+  <itunes:duration>1:50</itunes:duration>
+  <itunes:image href="https://img.img-cdn.yle.fi/crop_fill,w_1200,h_628/f_auto/39-12692236617e49e05397"/>
+</item>
+<item>
+  <title>Kahden henkilöauton ulosajo Tampereella – toinen autoista päätyi katolleen</title>
+  <link>https://yle.fi/a/74-20264799</link>
+  <guid>https://yle.fi/a/74-20264799</guid>
+  <pubDate>Fri, 01 Jan 2027 21:49:11 +0200</pubDate>
+  <description>Ajoneuvoissa oli yhteensä neljä henkilöä, mutta kukaan heistä ei loukkaantunut tilanteessa.</description>
+  <enclosure url="https://article-audio-backend-prod.c1.yle.fi/87-74-20264799.1798832951-001.mp3" length="0" type="audio/mpeg"/>
+  <itunes:duration>0:43</itunes:duration>
+  <itunes:image href="https://img.img-cdn.yle.fi/crop_extract,w_1080,h_607,x_0,y_108/crop_fill,w_1200,h_628/f_auto/39-17598416b3802436b3b4/1798832736"/>
+</item>
+<item>
   <title>Bolt aloitti Helsinki-Vantaalla tolppakyydit – Suomessa palvelu toimii ensi kertaa ilman sovellusta</title>
   <link>https://yle.fi/a/74-20264283</link>
   <guid>https://yle.fi/a/74-20264283</guid>
